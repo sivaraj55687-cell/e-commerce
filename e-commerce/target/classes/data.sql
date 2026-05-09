@@ -1,0 +1,12 @@
+INSERT INTO product (title, price, icon, description) VALUES ('Quantum Pro Laptop', 1499.99, 'fa-laptop', 'Ultra-thin, powerful next-gen processor.');
+INSERT INTO product (title, price, icon, description) VALUES ('SonicX Headphones', 249.99, 'fa-headphones', 'Active noise cancellation with deep bass.');
+INSERT INTO product (title, price, icon, description) VALUES ('Nova Smartwatch', 199.99, 'fa-stopwatch', 'Health tracking and seamless connectivity.');
+INSERT INTO product (title, price, icon, description) VALUES ('Vision VR Headset', 399.99, 'fa-vr-cardboard', 'Immersive virtual reality experience.');
+INSERT INTO product (title, price, icon, description) VALUES ('Aura Mechanical Keyboard', 129.99, 'fa-keyboard', 'RGB backlight with tactile switches.');
+INSERT INTO product (title, price, icon, description) VALUES ('ProStream Webcam', 89.99, 'fa-video', '4K resolution for crystal clear streams.');
+INSERT INTO product (title, price, icon, description) VALUES ('HyperDrive SSD 1TB', 159.99, 'fa-hard-drive', 'Lightning-fast portable solid state drive.');
+INSERT INTO product (title, price, icon, description) VALUES ('ErgoComfort Chair', 299.99, 'fa-chair', 'Premium ergonomic office chair for long sessions.');
+INSERT INTO product (title, price, icon, description) VALUES ('Nexus Smartphone', 899.99, 'fa-mobile-screen', 'Next generation 5G smartphone with AI camera.');
+INSERT INTO product (title, price, icon, description) VALUES ('Astro Drone', 499.99, 'fa-plane', 'High-performance drone with 4K recording.');
+INSERT INTO product (title, price, icon, description) VALUES ('GamerX Mouse', 59.99, 'fa-computer-mouse', 'Ultra-lightweight gaming mouse with precision sensor.');
+INSERT INTO product (title, price, icon, description) VALUES ('Echo Smart Speaker', 119.99, 'fa-speaker-deck', 'Voice-controlled smart speaker with rich sound.');

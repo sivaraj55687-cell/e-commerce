@@ -1,0 +1,4 @@
+com\technova\ecommerce\controller\ProductController.class
+com\technova\ecommerce\model\Product.class
+com\technova\ecommerce\repository\ProductRepository.class
+com\technova\ecommerce\EcommerceApplication.class
